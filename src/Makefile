@@ -42,10 +42,10 @@ FILES := \
 	$(wildcard places/data/*) \
 	$(wildcard writing/data/*)
 ../bbguimaraes.com/rss.xml:
-	cd ../ && src/generate.lua src/rss.lua > src/$@
+	cd ../ && $(GEN) src/rss.lua --output src/$@
 .PHONY: $(FILES)
 
 $(FILES):
-	cd .. && src/generate.lua src/$@.lua $(OUTDIR)/$@.html > $(OUTDIR)/$@.html
+	cd .. && src/generate.lua src/$@.lua --output $(OUTDIR)/$@.html
 
 generate: $(FILES) ../bbguimaraes.com/rss.xml
