@@ -28,7 +28,7 @@ return tag("head", nil, lines {
         {"name", "viewport"},
         {"content", "width=device-width, initial-scale=1"},
     }),
-    inline_tag("title", nil, table.concat(util.ifilter {
+    inline_tag("title", nil, concat(util.ifilter {
         var "title",
         var("title_suffix", false),
     }), ""),

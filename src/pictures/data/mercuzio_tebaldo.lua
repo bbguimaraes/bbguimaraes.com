@@ -167,7 +167,7 @@ Tebaldo preparing for the daring jump.
 
 return {
     timestamp = { 1784913572, "2026-07-24" },
-    title = "Mercuzio & Tebaldo",
+    title = inline_tag("span", {lang = "it"}, "Mercuzio & Tebaldo"),
     description = description,
     content = content,
     citation = citation,

@@ -74,7 +74,9 @@ local images <const> = {{
 
 return {
     timestamp = { 1787945400, "2026-08-28" },
-    title = "Serata flamenco, Reggia di Venaria Reale",
+    title = inline_tag(
+        "span", {lang = "it"},
+        "Serata flamenco, Reggia di Venaria Reale"),
     description = description,
     content = content,
     images = images,

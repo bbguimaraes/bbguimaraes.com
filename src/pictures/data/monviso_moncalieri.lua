@@ -35,7 +35,11 @@ quello emisperio, e l’altra parte nera
 
 return {
     timestamp = { 1762560000, "2025-11-08" },
-    title = "Monviso from Moncalieri",
+    title = concat {
+        inline_tag("span", {lang = "it"}, "Monviso"),
+        " from ",
+        inline_tag("span", {lang = "it"}, "Moncalieri"),
+    },
     description = description,
     content = content,
     citation = citation,

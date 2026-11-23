@@ -6,6 +6,7 @@ local file_url <const> = var "file_url"
 local base_url <const> = var "base_url"
 local generator <const> = var("generator", false)
 local title <const> = var "title"
+local title_plain <const> = plain({"span"}, title)
 local images <const> = var("images", {})
 
 local function generate_info()
@@ -63,9 +64,10 @@ var_and("citation", function(x)
 end)
 
 return include "master.lua" {
+    title = title_plain,
     og = {
         type = "article",
-        title = title,
+        title = title_plain,
         description = var("description", false),
         image = #images ~= 0
             and (base_url .. generator:file_url(var, "small", images[1].path))

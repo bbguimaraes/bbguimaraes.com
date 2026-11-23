@@ -21,7 +21,7 @@ var_and("images", function(x)
         x = x[1]
         table.insert(l, image {
             class = "main-img",
-            alt = title,
+            alt = plain({"span"}, title),
             src = generator:generate_image(var, "small", x.path, x),
         })
     end

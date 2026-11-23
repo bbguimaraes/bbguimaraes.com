@@ -17,7 +17,7 @@ local images <const> = {{
 
 return {
     timestamp = { 1758758400, "2025-09-25" },
-    title = "Costigliole d'Asti",
+    title = inline_tag("span", {lang = "it"}, "Costigliole d'Asti"),
     images = images,
     description = description,
     content = content,

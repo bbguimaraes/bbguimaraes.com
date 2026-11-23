@@ -101,7 +101,9 @@ local images <const> = {{
 
 return {
     timestamp = { 1793446200, "2026-10-31" },
-    title = "Associazione Torinese Tram Storici",
+    title = inline_tag(
+        "span", {lang = "it"},
+        "Associazione Torinese Tram Storici"),
     description = description,
     content = content,
     images = images,

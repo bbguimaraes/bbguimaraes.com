@@ -171,7 +171,7 @@ local images <const> = {{
 
 return {
     timestamp = { 1788652800, "2026-09-06" },
-    title = "Il giardino dei poeti",
+    title = inline_tag("span", {lang = "it"}, "Il giardino dei poeti"),
     description = description,
     content = content,
     images = images,
