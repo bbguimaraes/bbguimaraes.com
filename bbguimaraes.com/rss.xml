@@ -34,10 +34,18 @@
         <atom:link href="https://bbguimaraes.com/blog/rss.xml" rel="self" type="application/rss+xml" />
         <description>assert("this should not be happening");</description>
         <language>en-us</language>
-        <pubDate>Sat, 31 Oct 2026 23:14:59 +0000</pubDate>
-        <lastBuildDate>Sat, 31 Oct 2026 23:14:59 +0000</lastBuildDate>
+        <pubDate>Mon, 23 Nov 2026 15:23:12 +0000</pubDate>
+        <lastBuildDate>Mon, 23 Nov 2026 15:23:12 +0000</lastBuildDate>
         <docs>http://www.rssboard.org/rss-specification</docs>
         <generator>vim</generator>
+        <item>
+            <title><span lang="it">Autunno, Giardino La Marmora</span></title>
+            <link>https://bbguimaraes.com/pictures/autunno.html</link>
+            <guid>https://bbguimaraes.com/pictures/autunno.html</guid>
+            <pubDate>Sat, 21 Nov 2026 13:53:51 GMT</pubDate>
+            <category>pictures</category>
+            <description>Autumn comes to one of my favorite places in Torino, <a href="https://www.openstreetmap.org/way/23054276">Giardini La Marmora</a>, on the southern end of <a href="https://www.openstreetmap.org/node/2038200594">Quadrilatero Romano</a>, in front of <a href="https://www.openstreetmap.org/way/191229200">Palazzo della Luce</a>, with its fantastical fiery ginkgos and one of <a href="https://www.instagram.com/maradolfone/">Rodolfo Marasciuolo</a>'s marvelous statues (which deserve — and will have — a post of their own).</description>
+        </item>
         <item>
             <title><span lang="it">Associazione Torinese Tram Storici</span></title>
             <link>https://bbguimaraes.com/pictures/atts.html</link>
